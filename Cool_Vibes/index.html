@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cool Vibes 🎧</title>
+  <link rel="stylesheet" href="style.css"/>
+  <meta name="theme-color" content="#6a11cb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <div class="logo">🎧 Cool Vibes</div>
+    <nav>
+      <a href="#home" class="nav-link active" data-page="home">Home</a>
+      <a href="#music" class="nav-link" data-page="music">Music</a>
+      <a href="#videos" class="nav-link" data-page="videos">Videos</a>
+      <a href="#about" class="nav-link" data-page="about">About</a>
+      <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main id="app-container">
+    <!-- Home Page -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <h1>Welcome to <span>Cool Vibes</span></h1>
+        <p>Your world of music and good energy.</p>
+        <a href="#music" class="btn nav-link" data-page="music">Listen Now</a>
+      </div>
+
+      <section class="highlights">
+        <div class="card">
+          <img src="https://source.unsplash.com/300x200/?music" alt="Music">
+          <h3>Hot Tracks</h3>
+          <p>Check out the latest music drops from our community.</p>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/300x200/?video" alt="Videos">
+          <h3>Trending Videos</h3>
+          <p>Watch the freshest vibes from around the globe.</p>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/300x200/?party" alt="Party">
+          <h3>Join the Vibes</h3>
+          <p>Sign up and upload your own tracks and videos!</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- Music Page -->
+    <section id="music" class="page">
+      <div class="page-header">
+        <h1>Music <span>Collection</span></h1>
+        <p>Explore our curated playlists and tracks</p>
+      </div>
+      
+      <div class="genre-filter">
+        <h3>Browse by Genre</h3>
+        <div class="genre-buttons">
+          <button class="genre-btn active" data-genre="all">All Genres</button>
+          <button class="genre-btn" data-genre="rnb">R&B</button>
+          <button class="genre-btn" data-genre="jazz">Jazz</button>
+          <button class="genre-btn" data-genre="hiphop">Hip Hop</button>
+          <button class="genre-btn" data-genre="slowjams">Slow Jams</button>
+          <button class="genre-btn" data-genre="pop">Pop</button>
+          <button class="genre-btn" data-genre="rock">Rock</button>
+        </div>
+      </div>
+      
+      <div class="music-grid">
+        <div class="music-card" data-genre="pop">
+          <img src="https://source.unsplash.com/300x300/?popstar,microphone" alt="Pop Album">
+          <span class="genre-tag">Pop</span>
+          <h3>Summer Hits</h3>
+          <p>The hottest tracks for your summer vibes</p>
+          <button class="play-btn">▶ Play</button>
+        </div>
+        <div class="music-card" data-genre="jazz">
+          <img src="https://source.unsplash.com/300x300/?saxophone,jazz" alt="Jazz Album">
+          <span class="genre-tag">Jazz</span>
+          <h3>Smooth Jazz</h3>
+          <p>Classic jazz tunes for relaxation</p>
+          <button class="play-btn">▶ Play</button>
+        </div>
+        <div class="music-card" data-genre="rnb">
+          <img src="https://source.unsplash.com/300x300/?soul,singer" alt="R&B Album">
+          <span class="genre-tag">R&B</span>
+          <h3>Soul Sessions</h3>
+          <p>Soulful R&B tracks to feel the groove</p>
+          <button class="play-btn">▶ Play</button>
+        </div>
+        <div class="music-card" data-genre="hiphop">
+          <img src="https://source.unsplash.com/300x300/?rapper,urban" alt="Hip Hop Album">
+          <span class="genre-tag">Hip Hop</span>
+          <h3>Beats & Rhymes</h3>
+          <p>Fresh hip hop tracks with powerful lyrics</p>
+          <button class="play-btn">▶ Play</button>
+        </div>
+        <div class="music-card" data-genre="slowjams">
+          <img src="https://source.unsplash.com/300x300/?candles,piano" alt="Slow Jams Album">
+          <span class="genre-tag">Slow Jams</span>
+          <h3>Romantic Evenings</h3>
+          <p>Smooth slow jams for intimate moments</p>
+          <button class="play-btn">▶ Play</button>
+        </div>
+        <div class="music-card" data-genre="rock">
+          <img src="https://source.unsplash.com/300x300/?electricguitar,concert" alt="Rock Album">
+          <span class="genre-tag">Rock</span>
+          <h3>Classic Rock</h3>
+          <p>Timeless rock anthems that never get old</p>
+          <button class="play-btn">▶ Play</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos Page -->
+    <section id="videos" class="page">
+      <div class="page-header">
+        <h1>Video <span>Collection</span></h1>
+        <p>Watch the latest music videos and performances</p>
+      </div>
+      <div class="video-grid">
+        <div class="video-card">
+          <img src="https://source.unsplash.com/300x200/?musicvideo" alt="Video">
+          <h3>Live Sessions</h3>
+          <p>Exclusive live performances</p>
+          <button class="play-btn">▶ Watch</button>
+        </div>
+        <div class="video-card">
+          <img src="https://source.unsplash.com/300x200/?concert" alt="Video">
+          <h3>Festival Highlights</h3>
+          <p>Best moments from top music festivals</p>
+          <button class="play-btn">▶ Watch</button>
+        </div>
+        <div class="video-card">
+          <img src="https://source.unsplash.com/300x200/?band" alt="Video">
+          <h3>Artist Interviews</h3>
+          <p>Get to know your favorite artists</p>
+          <button class="play-btn">▶ Watch</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+      <div class="page-header">
+        <h1>About <span>Cool Vibes</span></h1>
+        <p>Our story and mission</p>
+      </div>
+      <div class="about-content">
+        <img src="https://source.unsplash.com/600x400/?music-studio" alt="Our Studio" class="about-image">
+        <div class="about-text">
+          <h2>Our Story</h2>
+          <p>Cool Vibes was founded in 2023 with a simple mission: to bring good music and positive energy to people everywhere.</p>
+          <p>We believe in the power of music to connect, inspire, and transform lives. Our team of passionate music lovers works tirelessly to curate the best content for our community.</p>
+          <h2>Our Team</h2>
+          <p>We're a diverse group of musicians, producers, and tech enthusiasts who share a love for great sound and good vibes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section id="contact" class="page">
+      <div class="page-header">
+        <h1>Get in <span>Touch</span></h1>
+        <p>We'd love to hear from you</p>
+      </div>
+      <div class="contact-form">
+        <form id="contact-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Cool Vibes | Made with 💜</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
